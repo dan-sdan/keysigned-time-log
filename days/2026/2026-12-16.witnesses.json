@@ -1,0 +1,25 @@
+{
+  "format": "KeySignedDailyLogWitnesses/1",
+  "day": "2026-12-16",
+  "file": "days/2026/2026-12-16.json",
+  "fileSHA256": "9e5712e5a0b51cca8d8b1989f078c4b864217b6d760e7012e5781566b1c72468",
+  "internetArchive": {
+    "status": "confirmed",
+    "captureUrl": "https://web.archive.org/web/20261217000603/https://raw.githubusercontent.com/dan-sdan/keysigned-time-log/main/days/2026/2026-12-16.json",
+    "capturedAt": "2026-12-17T00:06:03Z"
+  },
+  "openTimestamps": {
+    "status": "pending",
+    "calendar": "https://a.pool.opentimestamps.org",
+    "submittedAt": "2026-12-17T00:05:53.000Z"
+  },
+  "rekor": {
+    "status": "confirmed",
+    "uuid": "3f28651b144fe93c7655cb22a2c6d55666fbd2c7fcd784ab8c44bad50d3466646aef113ccfff7c4f",
+    "logIndex": 4443314789,
+    "integratedTime": 1797465977,
+    "integratedAt": "2026-12-17T00:06:17.000Z",
+    "entryUrl": "https://search.sigstore.dev/?logIndex=4443314789",
+    "publicKey": "keys/rekor-signing-key.pem"
+  }
+}
