@@ -9,9 +9,11 @@
     "capturedAt": "2026-12-20T00:06:42Z"
   },
   "openTimestamps": {
-    "status": "pending",
+    "status": "confirmed",
     "calendar": "https://a.pool.opentimestamps.org",
-    "submittedAt": "2026-12-20T00:05:53.000Z"
+    "submittedAt": "2026-12-20T00:05:53.000Z",
+    "bitcoinBlockHeight": 980863,
+    "otsFile": "days/2026/2026-12-19.json.ots"
   },
   "rekor": {
     "status": "confirmed",
