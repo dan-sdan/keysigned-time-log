@@ -1,0 +1,9 @@
+{
+  "format": "KeySignedDailyLog/1",
+  "day": "2026-12-22",
+  "timeZone": "Europe/London",
+  "tree": "RFC 9162 SHA-256, leaf = SHA-256(0x00 || record fingerprint)",
+  "root": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "previousDay": "2026-12-21",
+  "previousFileSHA256": "432dc53569e9b90d2c637b6e426dad18e4de93f39da9f24b81cf3971342243e7"
+}
