@@ -4,7 +4,9 @@
   "file": "days/2026/2026-12-23.json",
   "fileSHA256": "0231b33c80eecc0d424ac03d30a88fd8183b77e5a9b2ae65c59b7ee101fe582e",
   "internetArchive": {
-    "status": "pending"
+    "status": "confirmed",
+    "captureUrl": "https://web.archive.org/web/20261224000559/https://raw.githubusercontent.com/dan-sdan/keysigned-time-log/main/days/2026/2026-12-23.json",
+    "capturedAt": "2026-12-24T00:05:59Z"
   },
   "openTimestamps": {
     "status": "pending",
