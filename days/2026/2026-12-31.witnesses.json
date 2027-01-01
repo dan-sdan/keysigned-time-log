@@ -7,9 +7,11 @@
     "status": "pending"
   },
   "openTimestamps": {
-    "status": "pending",
+    "status": "confirmed",
     "calendar": "https://a.pool.opentimestamps.org",
-    "submittedAt": "2027-01-01T00:05:53.000Z"
+    "submittedAt": "2027-01-01T00:05:53.000Z",
+    "bitcoinBlockHeight": 982540,
+    "otsFile": "days/2026/2026-12-31.json.ots"
   },
   "rekor": {
     "status": "confirmed",
